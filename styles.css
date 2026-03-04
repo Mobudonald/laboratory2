@@ -1,0 +1,213 @@
+/* 1. Global Variables & Reset */
+:root {
+    --primary: #4f46e5;    /* Modern Indigo */
+    --primary-hover: #4f46b1;
+    --dark: #1e1b4b;       /* Deep Navy */
+    --light-bg: #f8fafc;   /* Soft Grey/Slate */
+    --white: #ffffff;
+    --success: #10b981;    /* Emerald Green */
+    --danger: #ef4444;     /* Soft Red */
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%; /* Forces body to fill the whole screen */
+    display: flex;
+    flex-direction: column;
+    background-color: var(--light-bg);
+    font-family: 'Inter', -apple-system, sans-serif;
+    line-height: 1.6;
+    background: linear-gradient(135deg, var(--dark) 0%, var(--primary) 100%);
+}
+
+/* 3. Hero Header Section */
+.hero {
+    color: var(--white);
+    /* Large bottom padding creates the "purple zone" for the table to slide into */
+    padding: 80px 20px 250px 20px; 
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+    flex-shrink: 0;
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    margin: 0 0 10px 0;
+    letter-spacing: -1px;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+    margin-bottom: 40px;
+}
+
+/* 4. Enrollment Form Card */
+.enroll-card {
+    background: var(--white);
+    padding: 36px;
+    border-radius: 16px;
+    max-width: 550px;
+    margin: 0 auto;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2);
+    color: var(--text-main);
+}
+
+/* 5. Student List Container */
+.container {
+    max-width: 1400px;
+    width: 95%;
+    /* Negative margin pulls the list up into the purple padding */
+    margin: -150px auto 60px; 
+    padding: 0 20px;
+    position: relative;
+    z-index: 10;
+    flex-grow: 1; /* Pushes the bottom of the page down */
+}
+
+.list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.list-header h2 {
+    color: var(--white);
+    font-size: 1.5rem;
+    margin: 0;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.counter-badge {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(4px);
+    color: var(--white);
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+/* 6. Table Styling */
+.table-container {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    text-align: left;
+    padding: 16px;
+    background-color: #f1f5f9;
+    color: var(--text-muted);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+td {
+    padding: 16px;
+    border-bottom: 1px solid #f1f5f9;
+    vertical-align: middle;
+}
+
+/* 7. Form Elements */
+.input-group {
+    display: flex;
+    gap: 12px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px 16px;
+    margin-bottom: 16px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.btn-enroll {
+    width: 100%;
+    background-color: var(--primary);
+    color: var(--white);
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-enroll:hover {
+    background-color: var(--primary-hover);
+}
+
+/* 8. Action Buttons & Tags */
+.course-tag {
+    background-color: #e0e7ff;
+    color: var(--primary);
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.btn-action {
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.btn-edit { background: #f1f5f9; color: var(--primary); }
+.btn-delete { background: #fee2e2; color: var(--danger); margin-left: 8px; }
+
+/* 9. Alerts */
+.alert-delete, .alert-update {
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 0.9rem;
+    border: 1px solid transparent;
+}
+
+.alert-delete { background: #fee2e2; color: #b91c1c; border-color: #fecaca; }
+.alert-update { background: #e0e7ff; color: #4338ca; border-color: #c7d2fe; }
+
+input, select {
+
+    width: 100%;          
+    padding: 14px 16px;    
+    margin-bottom: 12px;   
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 16px;       
+    box-sizing: border-box; 
+    display: block;
+}
+
+.input-group input {
+    padding: 10px 12px; 
+}
+html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh; /* 100% of the viewport height */
+    background-color: #f8fafc; /* Matches your light-bg variable */
+}
